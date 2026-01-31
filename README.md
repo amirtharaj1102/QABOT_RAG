@@ -6,6 +6,7 @@ This project implements a Retrieval Augmented Generation (RAG) API using **FastA
 
 - **Automated Ingestion**: Scrapes the Pigeon Airfryer page, cleans the content, and builds a vector index.
 - **RAG Pipeline**: Semantic search using OpenAI Embeddings and GPT-4o-mini for accurate answers.
+using Persistent Vector Database (ChromaDB).
 - **API Endpoints**: 
   - Start processing/indexing the data.
   - Ask questions via a RESTful interface.
